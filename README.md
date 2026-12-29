@@ -28,6 +28,8 @@ Places to find games that can be played directly in a web browser.
 - [itch.io — HTML5 Games](https://itch.io/games/html5/platform-web) — A large collection of independent games that can be played in a browser. Check each game's page for its price, requirements, and usage terms.
 - [itch.io — Top-Rated HTML5 Games](https://itch.io/games/top-rated/html5) — A discovery page for highly rated browser-playable HTML5 games.
 
+- [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=html5_browser_resources&utm_medium=directory&utm_campaign=launch) — Free multiplayer role-playing game for desktop browsers. Create an account to hunt monsters and collect equipment with friends.
+
 **What to check before adding a game**
 
 - Does the game load and work in a current desktop browser?
