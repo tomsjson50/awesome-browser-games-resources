@@ -27,6 +27,7 @@ Places to find games that can be played directly in a web browser.
 - [PlayFiddleBops](https://www.playfiddlebops.com/) — A browser-based game destination for people who want to discover and play web games.
 - [itch.io — HTML5 Games](https://itch.io/games/html5/platform-web) — A large collection of independent games that can be played in a browser. Check each game's page for its price, requirements, and usage terms.
 - [itch.io — Top-Rated HTML5 Games](https://itch.io/games/top-rated/html5) — A discovery page for highly rated browser-playable HTML5 games.
+- [Rungaroo](https://www.rungaroo.com/?utm_source=tomsjson50_awesome_browser_games_resources&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission) — A free daily word ladder played in the browser: change one letter at a time to get from the start word to the target, and every step must be a real word.
 
 **What to check before adding a game**
 
