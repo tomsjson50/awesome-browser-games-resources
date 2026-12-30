@@ -27,6 +27,7 @@ Places to find games that can be played directly in a web browser.
 - [PlayFiddleBops](https://www.playfiddlebops.com/) — A browser-based game destination for people who want to discover and play web games.
 - [itch.io — HTML5 Games](https://itch.io/games/html5/platform-web) — A large collection of independent games that can be played in a browser. Check each game's page for its price, requirements, and usage terms.
 - [itch.io — Top-Rated HTML5 Games](https://itch.io/games/top-rated/html5) — A discovery page for highly rated browser-playable HTML5 games.
+- [Games Like Krillion](https://gameslikekrillion.me/) — A free hub of 30 daily trivia and word-puzzle games that score rarer valid answers higher, playable instantly in desktop and mobile browsers.
 
 **What to check before adding a game**
 
